@@ -44,3 +44,5 @@ The four files are stored unchanged. Years 2015 to 2024.
 
 ## Run
 `python hipe_activity_analysis.py` (Python 3, pandas, matplotlib). Missing CSVs are downloaded.
+
+The chart above is drawn by `make_dark_chart.py` with the shared dark theme in `theme.py` (`python make_dark_chart.py`).
